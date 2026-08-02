@@ -1,0 +1,2 @@
+[09-Apr-2026 16:22:54 UTC] PHP Warning:  Constant CURRENCY_SYMBOL already defined in /home/woodzill/public_html/config/database.php on line 17
+[10-Apr-2026 07:39:36 UTC] PHP Warning:  Constant CURRENCY_SYMBOL already defined in /home/woodzill/public_html/config/database.php on line 17
